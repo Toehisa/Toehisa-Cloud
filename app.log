@@ -1,0 +1,152 @@
+2026-12-04T21:57:53.942+05:00  INFO 51532 --- [toehisa-cloud] [main] o.toehisa.cas.CASEngineConcurrencyTest   : Starting CASEngineConcurrencyTest using Java 27.0.1.0.3 with PID 51532 (started by toehisa in /home/toehisa/IdeaProjects/Toehisa-Cloud)
+2026-12-04T21:57:53.943+05:00 DEBUG 51532 --- [toehisa-cloud] [main] o.toehisa.cas.CASEngineConcurrencyTest   : Running with Spring Boot v4.0.0, Spring v7.0.1
+2026-12-04T21:57:53.943+05:00  INFO 51532 --- [toehisa-cloud] [main] o.toehisa.cas.CASEngineConcurrencyTest   : No active profile set, falling back to 1 default profile: "default"
+2026-12-04T21:57:54.223+05:00  INFO 51532 --- [toehisa-cloud] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-04T21:57:54.243+05:00  INFO 51532 --- [toehisa-cloud] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 16 ms. Found 2 JPA repository interfaces.
+2026-12-04T21:57:54.516+05:00  INFO 51532 --- [toehisa-cloud] [main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:32789/cas_db?loggerLevel=OFF (PostgreSQL 17.12)
+2026-12-04T21:57:54.531+05:00  INFO 51532 --- [toehisa-cloud] [main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
+2026-12-04T21:57:54.532+05:00  INFO 51532 --- [toehisa-cloud] [main] o.f.core.internal.command.DbValidate     : Successfully validated 1 migration (execution time 00:00.005s)
+2026-12-04T21:57:54.537+05:00  INFO 51532 --- [toehisa-cloud] [main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
+2026-12-04T21:57:54.559+05:00  INFO 51532 --- [toehisa-cloud] [main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
+2026-12-04T21:57:54.563+05:00  INFO 51532 --- [toehisa-cloud] [main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - init cas schema"
+2026-12-04T21:57:54.572+05:00  INFO 51532 --- [toehisa-cloud] [main] o.f.core.internal.command.DbMigrate      : Successfully applied 1 migration to schema "public", now at version v1 (execution time 00:00.004s)
+2026-12-04T21:57:54.600+05:00  INFO 51532 --- [toehisa-cloud] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-04T21:57:54.614+05:00  INFO 51532 --- [toehisa-cloud] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 7.1.8.Final
+2026-12-04T21:57:54.740+05:00  INFO 51532 --- [toehisa-cloud] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-04T21:57:54.751+05:00  INFO 51532 --- [toehisa-cloud] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-04T21:57:54.760+05:00  INFO 51532 --- [toehisa-cloud] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7da40bf4
+2026-12-04T21:57:54.760+05:00  INFO 51532 --- [toehisa-cloud] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-04T21:57:54.787+05:00  INFO 51532 --- [toehisa-cloud] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:32789/cas_db?loggerLevel=OFF]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 17.12
+	Default catalog/schema: cas_db/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-04T21:57:55.050+05:00  INFO 51532 --- [toehisa-cloud] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-04T21:57:55.051+05:00  INFO 51532 --- [toehisa-cloud] [main] org.hibernate.orm.jdbc.batch             : HHH100501: Automatic JDBC statement batching enabled (maximum batch size 25)
+2026-12-04T21:57:55.065+05:00  INFO 51532 --- [toehisa-cloud] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-04T21:57:55.147+05:00  INFO 51532 --- [toehisa-cloud] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-04T21:57:55.340+05:00  INFO 51532 --- [toehisa-cloud] [main] o.toehisa.cas.CASEngineConcurrencyTest   : Started CASEngineConcurrencyTest in 1.482 seconds (process running for 2.936)
+2026-12-04T21:57:55.835+05:00  INFO 51532 --- [toehisa-cloud] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-04T21:57:55.836+05:00  INFO 51532 --- [toehisa-cloud] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-04T21:57:55.837+05:00  INFO 51532 --- [toehisa-cloud] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-04T22:00:43.778+05:00  INFO 52188 --- [toehisa-cloud] [main] o.toehisa.cas.CASEngineConcurrencyTest   : Starting CASEngineConcurrencyTest using Java 27.0.1.0.3 with PID 52188 (started by toehisa in /home/toehisa/IdeaProjects/Toehisa-Cloud)
+2026-12-04T22:00:43.778+05:00 DEBUG 52188 --- [toehisa-cloud] [main] o.toehisa.cas.CASEngineConcurrencyTest   : Running with Spring Boot v4.0.0, Spring v7.0.1
+2026-12-04T22:00:43.778+05:00  INFO 52188 --- [toehisa-cloud] [main] o.toehisa.cas.CASEngineConcurrencyTest   : No active profile set, falling back to 1 default profile: "default"
+2026-12-04T22:00:44.062+05:00  INFO 52188 --- [toehisa-cloud] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-04T22:00:44.084+05:00  INFO 52188 --- [toehisa-cloud] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 18 ms. Found 2 JPA repository interfaces.
+2026-12-04T22:00:44.376+05:00  INFO 52188 --- [toehisa-cloud] [main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:32790/cas_db?loggerLevel=OFF (PostgreSQL 17.12)
+2026-12-04T22:00:44.389+05:00  INFO 52188 --- [toehisa-cloud] [main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
+2026-12-04T22:00:44.390+05:00  INFO 52188 --- [toehisa-cloud] [main] o.f.core.internal.command.DbValidate     : Successfully validated 1 migration (execution time 00:00.005s)
+2026-12-04T22:00:44.394+05:00  INFO 52188 --- [toehisa-cloud] [main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
+2026-12-04T22:00:44.414+05:00  INFO 52188 --- [toehisa-cloud] [main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
+2026-12-04T22:00:44.417+05:00  INFO 52188 --- [toehisa-cloud] [main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - init cas schema"
+2026-12-04T22:00:44.427+05:00  INFO 52188 --- [toehisa-cloud] [main] o.f.core.internal.command.DbMigrate      : Successfully applied 1 migration to schema "public", now at version v1 (execution time 00:00.005s)
+2026-12-04T22:00:44.456+05:00  INFO 52188 --- [toehisa-cloud] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-04T22:00:44.469+05:00  INFO 52188 --- [toehisa-cloud] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 7.1.8.Final
+2026-12-04T22:00:44.599+05:00  INFO 52188 --- [toehisa-cloud] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-04T22:00:44.610+05:00  INFO 52188 --- [toehisa-cloud] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-04T22:00:44.619+05:00  INFO 52188 --- [toehisa-cloud] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@5a3d52a0
+2026-12-04T22:00:44.620+05:00  INFO 52188 --- [toehisa-cloud] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-04T22:00:44.651+05:00  INFO 52188 --- [toehisa-cloud] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:32790/cas_db?loggerLevel=OFF]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 17.12
+	Default catalog/schema: cas_db/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-04T22:00:44.918+05:00  INFO 52188 --- [toehisa-cloud] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-04T22:00:44.919+05:00  INFO 52188 --- [toehisa-cloud] [main] org.hibernate.orm.jdbc.batch             : HHH100501: Automatic JDBC statement batching enabled (maximum batch size 25)
+2026-12-04T22:00:44.933+05:00  INFO 52188 --- [toehisa-cloud] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-04T22:00:45.020+05:00  INFO 52188 --- [toehisa-cloud] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-04T22:00:45.209+05:00  INFO 52188 --- [toehisa-cloud] [main] o.toehisa.cas.CASEngineConcurrencyTest   : Started CASEngineConcurrencyTest in 1.517 seconds (process running for 2.966)
+2026-12-04T22:00:45.702+05:00  INFO 52188 --- [toehisa-cloud] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-04T22:00:45.703+05:00  INFO 52188 --- [toehisa-cloud] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-04T22:00:45.704+05:00  INFO 52188 --- [toehisa-cloud] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-04T22:00:50.983+05:00  INFO 52624 --- [toehisa-cloud] [main] o.toehisa.cas.CASEngineConcurrencyTest   : Starting CASEngineConcurrencyTest using Java 27.0.1.0.3 with PID 52624 (started by toehisa in /home/toehisa/IdeaProjects/Toehisa-Cloud)
+2026-12-04T22:00:50.983+05:00 DEBUG 52624 --- [toehisa-cloud] [main] o.toehisa.cas.CASEngineConcurrencyTest   : Running with Spring Boot v4.0.0, Spring v7.0.1
+2026-12-04T22:00:50.984+05:00  INFO 52624 --- [toehisa-cloud] [main] o.toehisa.cas.CASEngineConcurrencyTest   : No active profile set, falling back to 1 default profile: "default"
+2026-12-04T22:00:51.280+05:00  INFO 52624 --- [toehisa-cloud] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-04T22:00:51.302+05:00  INFO 52624 --- [toehisa-cloud] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 18 ms. Found 2 JPA repository interfaces.
+2026-12-04T22:00:51.582+05:00  INFO 52624 --- [toehisa-cloud] [main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:32791/cas_db?loggerLevel=OFF (PostgreSQL 17.12)
+2026-12-04T22:00:51.596+05:00  INFO 52624 --- [toehisa-cloud] [main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
+2026-12-04T22:00:51.597+05:00  INFO 52624 --- [toehisa-cloud] [main] o.f.core.internal.command.DbValidate     : Successfully validated 1 migration (execution time 00:00.005s)
+2026-12-04T22:00:51.602+05:00  INFO 52624 --- [toehisa-cloud] [main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
+2026-12-04T22:00:51.620+05:00  INFO 52624 --- [toehisa-cloud] [main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
+2026-12-04T22:00:51.624+05:00  INFO 52624 --- [toehisa-cloud] [main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - init cas schema"
+2026-12-04T22:00:51.634+05:00  INFO 52624 --- [toehisa-cloud] [main] o.f.core.internal.command.DbMigrate      : Successfully applied 1 migration to schema "public", now at version v1 (execution time 00:00.005s)
+2026-12-04T22:00:51.664+05:00  INFO 52624 --- [toehisa-cloud] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-04T22:00:51.678+05:00  INFO 52624 --- [toehisa-cloud] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 7.1.8.Final
+2026-12-04T22:00:51.801+05:00  INFO 52624 --- [toehisa-cloud] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-04T22:00:51.811+05:00  INFO 52624 --- [toehisa-cloud] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-04T22:00:51.821+05:00  INFO 52624 --- [toehisa-cloud] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@6195ce27
+2026-12-04T22:00:51.822+05:00  INFO 52624 --- [toehisa-cloud] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-04T22:00:51.854+05:00  INFO 52624 --- [toehisa-cloud] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:32791/cas_db?loggerLevel=OFF]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 17.12
+	Default catalog/schema: cas_db/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-04T22:00:52.115+05:00  INFO 52624 --- [toehisa-cloud] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-04T22:00:52.117+05:00  INFO 52624 --- [toehisa-cloud] [main] org.hibernate.orm.jdbc.batch             : HHH100501: Automatic JDBC statement batching enabled (maximum batch size 25)
+2026-12-04T22:00:52.131+05:00  INFO 52624 --- [toehisa-cloud] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-04T22:00:52.218+05:00  INFO 52624 --- [toehisa-cloud] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-04T22:00:52.405+05:00  INFO 52624 --- [toehisa-cloud] [main] o.toehisa.cas.CASEngineConcurrencyTest   : Started CASEngineConcurrencyTest in 1.508 seconds (process running for 2.968)
+2026-12-04T22:00:52.881+05:00  INFO 52624 --- [toehisa-cloud] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-04T22:00:52.882+05:00  INFO 52624 --- [toehisa-cloud] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-04T22:00:52.883+05:00  INFO 52624 --- [toehisa-cloud] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-04T22:01:34.219+05:00  INFO 53092 --- [toehisa-cloud] [main] o.toehisa.cas.CASEngineConcurrencyTest   : Starting CASEngineConcurrencyTest using Java 27.0.1.0.3 with PID 53092 (started by toehisa in /home/toehisa/IdeaProjects/Toehisa-Cloud)
+2026-12-04T22:01:34.219+05:00 DEBUG 53092 --- [toehisa-cloud] [main] o.toehisa.cas.CASEngineConcurrencyTest   : Running with Spring Boot v4.0.0, Spring v7.0.1
+2026-12-04T22:01:34.220+05:00  INFO 53092 --- [toehisa-cloud] [main] o.toehisa.cas.CASEngineConcurrencyTest   : No active profile set, falling back to 1 default profile: "default"
+2026-12-04T22:01:34.502+05:00  INFO 53092 --- [toehisa-cloud] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-04T22:01:34.525+05:00  INFO 53092 --- [toehisa-cloud] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 18 ms. Found 2 JPA repository interfaces.
+2026-12-04T22:01:34.819+05:00  INFO 53092 --- [toehisa-cloud] [main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:32792/cas_db?loggerLevel=OFF (PostgreSQL 17.12)
+2026-12-04T22:01:34.833+05:00  INFO 53092 --- [toehisa-cloud] [main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
+2026-12-04T22:01:34.834+05:00  INFO 53092 --- [toehisa-cloud] [main] o.f.core.internal.command.DbValidate     : Successfully validated 1 migration (execution time 00:00.005s)
+2026-12-04T22:01:34.839+05:00  INFO 53092 --- [toehisa-cloud] [main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
+2026-12-04T22:01:34.856+05:00  INFO 53092 --- [toehisa-cloud] [main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
+2026-12-04T22:01:34.860+05:00  INFO 53092 --- [toehisa-cloud] [main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - init cas schema"
+2026-12-04T22:01:34.870+05:00  INFO 53092 --- [toehisa-cloud] [main] o.f.core.internal.command.DbMigrate      : Successfully applied 1 migration to schema "public", now at version v1 (execution time 00:00.005s)
+2026-12-04T22:01:34.903+05:00  INFO 53092 --- [toehisa-cloud] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-04T22:01:34.916+05:00  INFO 53092 --- [toehisa-cloud] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 7.1.8.Final
+2026-12-04T22:01:35.046+05:00  INFO 53092 --- [toehisa-cloud] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-04T22:01:35.057+05:00  INFO 53092 --- [toehisa-cloud] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-04T22:01:35.067+05:00  INFO 53092 --- [toehisa-cloud] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@6a175162
+2026-12-04T22:01:35.067+05:00  INFO 53092 --- [toehisa-cloud] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-04T22:01:35.100+05:00  INFO 53092 --- [toehisa-cloud] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:32792/cas_db?loggerLevel=OFF]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 17.12
+	Default catalog/schema: cas_db/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-04T22:01:35.365+05:00  INFO 53092 --- [toehisa-cloud] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-04T22:01:35.366+05:00  INFO 53092 --- [toehisa-cloud] [main] org.hibernate.orm.jdbc.batch             : HHH100501: Automatic JDBC statement batching enabled (maximum batch size 25)
+2026-12-04T22:01:35.380+05:00  INFO 53092 --- [toehisa-cloud] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-04T22:01:35.465+05:00  INFO 53092 --- [toehisa-cloud] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-04T22:01:35.663+05:00  INFO 53092 --- [toehisa-cloud] [main] o.toehisa.cas.CASEngineConcurrencyTest   : Started CASEngineConcurrencyTest in 1.531 seconds (process running for 3.005)
+2026-12-04T22:01:36.166+05:00  INFO 53092 --- [toehisa-cloud] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-04T22:01:36.168+05:00  INFO 53092 --- [toehisa-cloud] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-04T22:01:36.169+05:00  INFO 53092 --- [toehisa-cloud] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
