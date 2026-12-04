@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: cas-postgres
+    environment:
+      POSTGRES_DB: cas_db
+      POSTGRES_USER: cas_migrator
+      POSTGRES_PASSWORD: cas_migrator_secret
+    ports:
+      - "5433:5432"
+    volumes:
+      - cas_pgdata:/var/lib/postgresql/data
+      - ./docker/postgres/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U cas_migrator -d cas_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  cas_pgdata:
